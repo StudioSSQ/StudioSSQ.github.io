@@ -46,8 +46,12 @@ StudioSSQ.github.io/
 ├── index.pt.html               Portuguese (Brazil) landing page
 ├── style.css                   Shared styles (dark + violet theme)
 ├── assets/
-│   ├── logo.svg                StudioSSQ / ZENTRA mark (vector)
-│   ├── logo.png                Mark (raster)
+│   ├── studio-logo.png         StudioSSQ mascot, original 1024×1024 (source of truth)
+│   ├── studio-logo-192.png     StudioSSQ mascot 192×192 (About section)
+│   ├── studio-logo-64.png      StudioSSQ mascot 64×64 (header)
+│   ├── studio-logo-32.png      StudioSSQ mascot 32×32 (favicon)
+│   ├── logo.svg                ZENTRA mark (vector; kept for product use)
+│   ├── logo.png                ZENTRA mark (raster; kept for product use)
 │   ├── zentra-banner.png       Hero banner
 │   └── screenshots/
 │       ├── 01-overview-dark.png
@@ -62,5 +66,7 @@ StudioSSQ.github.io/
 ## Notes
 
 - Static only: no login, no database, no backend. No JavaScript is required.
-- Branding and screenshot assets are copied from the ZENTRA Control Center repository.
+- The StudioSSQ brand mark is the mascot (`assets/studio-logo.png`). The header and About section use resized copies; the favicon is `assets/studio-logo-32.png`.
+- Seasonal mascot variants: replace `assets/studio-logo.png` with the new artwork, regenerate the 192/64/32 px PNGs, commit and push. No code changes are needed.
+- ZENTRA branding (`logo.svg`, `logo.png`, `zentra-banner.png`) and screenshots are copied from the ZENTRA Control Center repository and belong to the product.
 - ZENTRA Control Center is released under the Apache License 2.0.
