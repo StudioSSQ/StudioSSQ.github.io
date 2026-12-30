@@ -695,6 +695,14 @@ a.badge:hover {
   line-height: 1.55;
 }
 
+.about-content p.about-motto {
+  margin: -12px 0 28px;
+  color: #b9a6fc;
+  font-size: 18px;
+  font-style: italic;
+  line-height: 1.5;
+}
+
 .about-links {
   display: flex;
   flex-wrap: wrap;
